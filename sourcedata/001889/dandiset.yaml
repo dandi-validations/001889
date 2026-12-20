@@ -1,0 +1,58 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 1030056936896
+  numberOfFiles: 58
+  numberOfSubjects: 6
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - ProcessingModule
+  - ElectricalSeries
+  - Units
+  - ElectrodeGroup
+citation: Halcrow, Chris (2026) Multicontext VR memory location task (Version draft)
+  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001889/draft
+contributor:
+- affiliation: []
+  email: chrishalcrow@gmail.com
+  includeInCitation: true
+  name: Halcrow, Chris
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2026-07-08T07:47:24.806608+00:00'
+description: A nice description
+id: DANDI:001889/draft
+identifier: DANDI:001889
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001889/versions/draft/assets/
+name: Multicontext VR memory location task
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/001889/draft
+version: draft
