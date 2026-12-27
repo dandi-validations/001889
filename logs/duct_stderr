@@ -1,0 +1,92 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-27 13:54:56,301 [    INFO] Validating 60 files
+2026-12-27 13:54:56,615 [    INFO] [1/60] sub-M26/sub-M26_ses-D22MCVR_video.avi: OK
+2026-12-27 13:54:56,695 [    INFO] [2/60] sub-M26/sub-M26_ses-D23MCVR_video.avi: OK
+2026-12-27 13:54:56,767 [    INFO] [3/60] sub-M26/sub-M26_ses-D20MCVR_video.avi: OK
+2026-12-27 13:54:56,836 [    INFO] [4/60] sub-M26/sub-M26_ses-D24MCVR_video.avi: OK
+2026-12-27 13:54:57,291 [    INFO] [5/60] sub-M26/sub-M26_ses-D21MCVR_video.avi: OK
+2026-12-27 13:55:07,849 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:07,933 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:08,137 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:08,628 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:45,057 [    INFO] [6/60] sub-M26/sub-M26_ses-D24MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:55:45,285 [    INFO] [7/60] sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:55:51,967 [    INFO] [8/60] sub-M26/sub-M26_ses-D20MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:55:52,140 [    INFO] [9/60] sub-M25/sub-M25_ses-D26MCVR_video.avi: OK
+2026-12-27 13:55:52,230 [    INFO] [10/60] sub-M25/sub-M25_ses-D31MCVR_video.avi: OK
+2026-12-27 13:55:52,292 [    INFO] [11/60] sub-M25/sub-M25_ses-D27MCVR_video.avi: OK
+2026-12-27 13:55:59,654 [    INFO] [12/60] sub-M26/sub-M26_ses-D21MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:10,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:56:10,068 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:56:47,662 [    INFO] [13/60] sub-M25/sub-M25_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:49,089 [    INFO] [14/60] sub-M25/sub-M25_ses-D31MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:51,645 [    INFO] [15/60] sub-M25/sub-M25_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:55,151 [    INFO] [16/60] sub-M25/sub-M25_ses-D26MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:55,679 [    INFO] [17/60] sub-M25/sub-M25_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:56,674 [    INFO] [18/60] sub-M26/sub-M26_ses-D22MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:56,736 [    INFO] [19/60] sub-M25/sub-M25_ses-D29MCVR_video.avi: OK
+2026-12-27 13:56:56,797 [    INFO] [20/60] sub-M25/sub-M25_ses-D30MCVR_video.avi: OK
+2026-12-27 13:56:56,859 [    INFO] [21/60] sub-M25/sub-M25_ses-D28MCVR_video.avi: OK
+2026-12-27 13:56:56,922 [    INFO] [22/60] sub-M27/sub-M27_ses-D28MCVR_video.avi: OK
+2026-12-27 13:56:57,057 [    INFO] [23/60] sub-M27/sub-M27_ses-D29MCVR_video.avi: OK
+2026-12-27 13:56:57,132 [    INFO] [24/60] sub-M27/sub-M27_ses-D25MCVR_video.avi: OK
+2026-12-27 13:56:57,198 [    INFO] [25/60] sub-M27/sub-M27_ses-D30MCVR_video.avi: OK
+2026-12-27 13:56:57,508 [    INFO] [26/60] sub-M27/sub-M27_ses-D27MCVR_video.avi: OK
+2026-12-27 13:57:31,846 [    INFO] [27/60] sub-M27/sub-M27_ses-D25MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:32,025 [    INFO] [28/60] sub-M22/sub-M22_ses-D46MCVR_video.avi: OK
+2026-12-27 13:57:32,225 [    INFO] [29/60] sub-M27/sub-M27_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:32,349 [    INFO] [30/60] sub-M22/sub-M22_ses-D43MCVR_video.avi: OK
+2026-12-27 13:57:33,929 [    INFO] [31/60] sub-M27/sub-M27_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:34,281 [    INFO] [32/60] sub-M27/sub-M27_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:34,347 [    INFO] [33/60] sub-M22/sub-M22_ses-D45MCVR_video.avi: OK
+2026-12-27 13:57:34,410 [    INFO] [34/60] sub-M22/sub-M22_ses-D42MCVR_video.avi: OK
+2026-12-27 13:57:34,478 [    INFO] [35/60] sub-M22/sub-M22_ses-D44MCVR_video.avi: OK
+2026-12-27 13:57:36,082 [    INFO] [36/60] sub-M22/sub-M22_ses-D44MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:06,382 [    INFO] [37/60] sub-M22/sub-M22_ses-D43MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:07,100 [    INFO] [38/60] sub-M22/sub-M22_ses-D45MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:07,272 [    INFO] [39/60] sub-M22/sub-M22_ses-D46MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:07,337 [    INFO] [40/60] sub-M29/sub-M29_ses-D29MCVR_video.avi: OK
+2026-12-27 13:58:07,403 [    INFO] [41/60] sub-M29/sub-M29_ses-D28MCVR_video.avi: OK
+2026-12-27 13:58:07,467 [    INFO] [42/60] sub-M29/sub-M29_ses-D24MCVR_video.avi: OK
+2026-12-27 13:58:07,606 [    INFO] [43/60] sub-M29/sub-M29_ses-D26MCVR_video.avi: OK
+2026-12-27 13:58:07,757 [    INFO] [44/60] sub-M29/sub-M29_ses-D27MCVR_video.avi: OK
+2026-12-27 13:58:09,675 [    INFO] [45/60] sub-M22/sub-M22_ses-D42MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:19,888 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:59:20,348 [    INFO] [46/60] sub-M29/sub-M29_ses-D24MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:20,946 [    INFO] [47/60] sub-M28/sub-M28_ses-D26MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:22,662 [    INFO] [48/60] sub-M29/sub-M29_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:22,863 [    INFO] [49/60] sub-M28/sub-M28_ses-D26MCVR_video.avi: OK
+2026-12-27 13:59:22,931 [    INFO] [50/60] sub-M29/sub-M29_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:23,005 [    INFO] [51/60] sub-M28/sub-M28_ses-D28MCVR_video.avi: OK
+2026-12-27 13:59:24,505 [    INFO] [52/60] sub-M29/sub-M29_ses-D26MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:24,579 [    INFO] [53/60] sub-M28/sub-M28_ses-D24MCVR_video.avi: OK
+2026-12-27 13:59:26,878 [    INFO] [54/60] sub-M29/sub-M29_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:26,943 [    INFO] [55/60] sub-M28/sub-M28_ses-D29MCVR_video.avi: OK
+2026-12-27 13:59:27,090 [    INFO] [56/60] sub-M28/sub-M28_ses-D27MCVR_video.avi: OK
+2026-12-27 13:59:27,836 [    INFO] [57/60] sub-M28/sub-M28_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:58,226 [    INFO] [58/60] sub-M28/sub-M28_ses-D24MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 14:00:09,066 [    INFO] [59/60] sub-M28/sub-M28_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 14:00:10,130 [    INFO] [60/60] sub-M28/sub-M28_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 14:00:11,325 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 118
+By severity:
+  ERROR: 29
+  WARNING: 29
+  INFO: 60
+By validator:
+  dandi: 60
+  nwbinspector: 58
+By standard:
+  DANDI-LAYOUT: 60
+  N/A: 58
+2026-12-27 14:00:11,325 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-13.54.53Z-3997.log
+2026-12-27 14:00:12,089 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.00.12Z-13533.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

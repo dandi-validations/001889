@@ -1,0 +1,231 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-27T13:54:48+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-27T13:54:48+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001889 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001889 --output ./derivatives bash './code/run.sh' '.' '001889' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001889/draft/dandiset.yaml?versionId=OfIBCGROD6FkM415SeS_loJEB.PiT2.Q'"...
+2026-12-27T13:54:48+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001889 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D43MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D42MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D44MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D45MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D43MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D44MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D42MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D46MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D26MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D45MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D27MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D28MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M22/sub-M22_ses-D46MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D29MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D26MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D30MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D28MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D27MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D31MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D20MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D29MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D21MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D22MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M25/sub-M25_ses-D31MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D23MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D20MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D21MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D24MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D25MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D22MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D27MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M26/sub-M26_ses-D24MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D28MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D29MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D25MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D30MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D27MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D24MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D28MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D26MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M27/sub-M27_ses-D29MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D27MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D24MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D28MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D29MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D26MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D24MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D27MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D28MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D26MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D27MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D24MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D28MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M28/sub-M28_ses-D29MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D26MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D29MCVR_video.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D28MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D27MCVR_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001889/sub-M29/sub-M29_ses-D29MCVR_ecephys+behavior.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 60)
+Registered 60 of 60 files with their S3 URLs (none downloaded).
+Left out 1 files that the manifest gives no SHA-256 digest. Each is reported as an error.
+=== Validating Dandiset 001889 (--missing-file-content=stream, -J 8) ===
+2026-12-27 13:54:56,301 [    INFO] Validating 60 files
+2026-12-27 13:54:56,615 [    INFO] [1/60] sub-M26/sub-M26_ses-D22MCVR_video.avi: OK
+2026-12-27 13:54:56,695 [    INFO] [2/60] sub-M26/sub-M26_ses-D23MCVR_video.avi: OK
+2026-12-27 13:54:56,767 [    INFO] [3/60] sub-M26/sub-M26_ses-D20MCVR_video.avi: OK
+2026-12-27 13:54:56,836 [    INFO] [4/60] sub-M26/sub-M26_ses-D24MCVR_video.avi: OK
+2026-12-27 13:54:57,291 [    INFO] [5/60] sub-M26/sub-M26_ses-D21MCVR_video.avi: OK
+2026-12-27 13:55:07,849 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:07,933 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:08,137 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:08,628 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:55:45,057 [    INFO] [6/60] sub-M26/sub-M26_ses-D24MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:55:45,285 [    INFO] [7/60] sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:55:51,967 [    INFO] [8/60] sub-M26/sub-M26_ses-D20MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:55:52,140 [    INFO] [9/60] sub-M25/sub-M25_ses-D26MCVR_video.avi: OK
+2026-12-27 13:55:52,230 [    INFO] [10/60] sub-M25/sub-M25_ses-D31MCVR_video.avi: OK
+2026-12-27 13:55:52,292 [    INFO] [11/60] sub-M25/sub-M25_ses-D27MCVR_video.avi: OK
+2026-12-27 13:55:59,654 [    INFO] [12/60] sub-M26/sub-M26_ses-D21MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:10,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:56:10,068 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:56:47,662 [    INFO] [13/60] sub-M25/sub-M25_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:49,089 [    INFO] [14/60] sub-M25/sub-M25_ses-D31MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:51,645 [    INFO] [15/60] sub-M25/sub-M25_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:55,151 [    INFO] [16/60] sub-M25/sub-M25_ses-D26MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:55,679 [    INFO] [17/60] sub-M25/sub-M25_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:56,674 [    INFO] [18/60] sub-M26/sub-M26_ses-D22MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:56:56,736 [    INFO] [19/60] sub-M25/sub-M25_ses-D29MCVR_video.avi: OK
+2026-12-27 13:56:56,797 [    INFO] [20/60] sub-M25/sub-M25_ses-D30MCVR_video.avi: OK
+2026-12-27 13:56:56,859 [    INFO] [21/60] sub-M25/sub-M25_ses-D28MCVR_video.avi: OK
+2026-12-27 13:56:56,922 [    INFO] [22/60] sub-M27/sub-M27_ses-D28MCVR_video.avi: OK
+2026-12-27 13:56:57,057 [    INFO] [23/60] sub-M27/sub-M27_ses-D29MCVR_video.avi: OK
+2026-12-27 13:56:57,132 [    INFO] [24/60] sub-M27/sub-M27_ses-D25MCVR_video.avi: OK
+2026-12-27 13:56:57,198 [    INFO] [25/60] sub-M27/sub-M27_ses-D30MCVR_video.avi: OK
+2026-12-27 13:56:57,508 [    INFO] [26/60] sub-M27/sub-M27_ses-D27MCVR_video.avi: OK
+2026-12-27 13:57:31,846 [    INFO] [27/60] sub-M27/sub-M27_ses-D25MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:32,025 [    INFO] [28/60] sub-M22/sub-M22_ses-D46MCVR_video.avi: OK
+2026-12-27 13:57:32,225 [    INFO] [29/60] sub-M27/sub-M27_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:32,349 [    INFO] [30/60] sub-M22/sub-M22_ses-D43MCVR_video.avi: OK
+2026-12-27 13:57:33,929 [    INFO] [31/60] sub-M27/sub-M27_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:34,281 [    INFO] [32/60] sub-M27/sub-M27_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:57:34,347 [    INFO] [33/60] sub-M22/sub-M22_ses-D45MCVR_video.avi: OK
+2026-12-27 13:57:34,410 [    INFO] [34/60] sub-M22/sub-M22_ses-D42MCVR_video.avi: OK
+2026-12-27 13:57:34,478 [    INFO] [35/60] sub-M22/sub-M22_ses-D44MCVR_video.avi: OK
+2026-12-27 13:57:36,082 [    INFO] [36/60] sub-M22/sub-M22_ses-D44MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:06,382 [    INFO] [37/60] sub-M22/sub-M22_ses-D43MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:07,100 [    INFO] [38/60] sub-M22/sub-M22_ses-D45MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:07,272 [    INFO] [39/60] sub-M22/sub-M22_ses-D46MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:07,337 [    INFO] [40/60] sub-M29/sub-M29_ses-D29MCVR_video.avi: OK
+2026-12-27 13:58:07,403 [    INFO] [41/60] sub-M29/sub-M29_ses-D28MCVR_video.avi: OK
+2026-12-27 13:58:07,467 [    INFO] [42/60] sub-M29/sub-M29_ses-D24MCVR_video.avi: OK
+2026-12-27 13:58:07,606 [    INFO] [43/60] sub-M29/sub-M29_ses-D26MCVR_video.avi: OK
+2026-12-27 13:58:07,757 [    INFO] [44/60] sub-M29/sub-M29_ses-D27MCVR_video.avi: OK
+2026-12-27 13:58:09,675 [    INFO] [45/60] sub-M22/sub-M22_ses-D42MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:58:19,888 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:59:20,348 [    INFO] [46/60] sub-M29/sub-M29_ses-D24MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:20,946 [    INFO] [47/60] sub-M28/sub-M28_ses-D26MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:22,662 [    INFO] [48/60] sub-M29/sub-M29_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:22,863 [    INFO] [49/60] sub-M28/sub-M28_ses-D26MCVR_video.avi: OK
+2026-12-27 13:59:22,931 [    INFO] [50/60] sub-M29/sub-M29_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:23,005 [    INFO] [51/60] sub-M28/sub-M28_ses-D28MCVR_video.avi: OK
+2026-12-27 13:59:24,505 [    INFO] [52/60] sub-M29/sub-M29_ses-D26MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:24,579 [    INFO] [53/60] sub-M28/sub-M28_ses-D24MCVR_video.avi: OK
+2026-12-27 13:59:26,878 [    INFO] [54/60] sub-M29/sub-M29_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:26,943 [    INFO] [55/60] sub-M28/sub-M28_ses-D29MCVR_video.avi: OK
+2026-12-27 13:59:27,090 [    INFO] [56/60] sub-M28/sub-M28_ses-D27MCVR_video.avi: OK
+2026-12-27 13:59:27,836 [    INFO] [57/60] sub-M28/sub-M28_ses-D27MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 13:59:58,226 [    INFO] [58/60] sub-M28/sub-M28_ses-D24MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 14:00:09,066 [    INFO] [59/60] sub-M28/sub-M28_ses-D29MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 14:00:10,130 [    INFO] [60/60] sub-M28/sub-M28_ses-D28MCVR_ecephys+behavior.nwb: 2 issues
+2026-12-27 14:00:11,325 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 118
+By severity:
+  ERROR: 29
+  WARNING: 29
+  INFO: 60
+By validator:
+  dandi: 60
+  nwbinspector: 58
+By standard:
+  DANDI-LAYOUT: 60
+  N/A: 58
+2026-12-27 14:00:11,325 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-13.54.53Z-3997.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-27 14:00:12,089 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.00.12Z-13533.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001889/001889/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001889/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-27T14:00:16+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001889 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001889 --output ./derivatives bash './code/run.sh' '.' '001889' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001889/draft/dandiset.yaml?versionId=OfIBCGROD6FkM415SeS_loJEB.PiT2.Q'
+Log files location: ./logs/duct_
+Wall Clock Time: 328.422 sec
+Memory Peak Usage (RSS): 2.7 GB
+Memory Average Usage (RSS): 2.1 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 35.6 GB
+Memory Peak Percentage: 15.40%
+Memory Average Percentage: 11.80%
+CPU Peak Usage: 474.90%
+Average CPU Usage: 315.60%
+
